@@ -9,6 +9,6 @@
       (json/read-str s :key-fn keyword))))
 
 (def cfg (or (read-config "config.json")
-             {:baseUrl "https://jira.company-it.local:8080"
+             {:baseUrl "https://jira.local:8080"
               :pwd "password"
               :usr "username"}))
